@@ -1,0 +1,6 @@
+playwright
+streamlit
+SQLAlchemy
+google-generativeai
+python-dotenv
+pydantic
